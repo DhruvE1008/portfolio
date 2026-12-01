@@ -1,0 +1,378 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Dhruv Erinjery</title>
+  <meta name="description" content="Dhruv Erinjery, software engineer in Auckland. Final-year BE(Hons) at the University of Auckland, building full-stack products and LLM agents that upgrade real codebases." />
+  <meta property="og:title" content="Dhruv Erinjery — Software Engineer" />
+  <meta property="og:description" content="Full-stack builder and research scholar in Auckland. Graduating November 2026." />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#f2eee6" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@500;700;800&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+<body class="is-loading">
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader-name">
+      <span class="loader-word" data-loader-split>Dhruv</span>
+      <span class="loader-word loader-word-2" data-loader-split>Erinjery</span>
+    </div>
+    <span class="loader-sub" id="loader-sub">Software engineer · Auckland</span>
+    <span class="loader-bar"><span id="loader-bar-fill"></span></span>
+  </div>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="progress" id="progress" aria-hidden="true"></div>
+  <canvas id="bg" aria-hidden="true"></canvas>
+
+  <header class="top">
+    <a href="#top" class="top-logo" data-scroll>DE<span>®</span></a>
+    <div class="top-mid">
+      <span>Software engineer</span>
+      <span class="top-time"><span id="clock">--:--</span> Auckland</span>
+    </div>
+    <button class="top-menu" id="menu-btn" aria-expanded="false" aria-controls="menu">
+      <span class="menu-word">Menu</span>
+      <span class="menu-word">Close</span>
+    </button>
+  </header>
+
+  <div class="menu" id="menu" aria-hidden="true">
+    <nav class="menu-links">
+      <a href="#intro" data-scroll><i>01</i><span>About</span><em>↗</em></a>
+      <a href="#work" data-scroll><i>02</i><span>Work</span><em>↗</em></a>
+      <a href="#research" data-scroll><i>03</i><span>Research</span><em>↗</em></a>
+      <a href="#experience" data-scroll><i>04</i><span>Experience</span><em>↗</em></a>
+      <a href="#skills" data-scroll><i>05</i><span>Skills</span><em>↗</em></a>
+      <a href="#contact" data-scroll><i>06</i><span>Contact</span><em>↗</em></a>
+    </nav>
+    <div class="menu-foot">
+      <a href="mailto:dhruverinjery@gmail.com">dhruverinjery@gmail.com</a>
+      <div>
+        <a href="https://github.com/DhruvE1008" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/dhruv-erinjery-7653bb25b/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="/resume.pdf" target="_blank" rel="noopener">Resume</a>
+      </div>
+    </div>
+  </div>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero" id="hero">
+      <div class="hero-meta">
+        <span>Final-year BE(Hons), University of Auckland</span>
+        <span>Portfolio, 2026</span>
+      </div>
+      <h1 class="hero-title" aria-label="Dhruv Erinjery">
+        <span class="hero-word" data-split>Dhruv</span>
+        <span class="hero-word hero-word-2" data-split>Erinjery</span>
+      </h1>
+      <div class="hero-foot">
+        <p class="hero-tag">
+          I build full-stack projects, and have worked on AI pipeline projects to upgrade codebases.
+        </p>
+        <div class="hero-cue">
+          <span class="hero-hint">drag · click · scroll</span>
+          <span class="cue-line"></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTRO -->
+    <section class="intro" id="intro">
+      <p class="intro-text" id="intro-text">
+        I'm a software engineering student in my last year at the University of Auckland,
+        on the Dean's Honours List every year and elected class rep for my cohort.
+        Last summer a research scholarship had me building a pipeline of LLM agents that
+        refactor Java, then measuring whether the code actually got better.
+        Before that I shipped websites for paying clients. This year my honours research is an
+        agentic tool that upgrades legacy systems on its own.
+      </p>
+      <figure class="intro-photo" id="intro-photo">
+        <img src="/photo.jpg" alt="Dhruv Erinjery" loading="lazy" onerror="this.closest('figure').hidden = true" />
+        <figcaption>Auckland, 2026</figcaption>
+      </figure>
+      <ul class="intro-facts">
+        <li><b data-count="8.5" data-decimals="1">8.5</b><span>GPA out of 9</span></li>
+        <li><b data-count="3" data-suffix="×">3×</b><span>Dean's Honours List</span></li>
+        <li><b>1st</b><span>in course, Object-Oriented Programming</span></li>
+        <li><b data-count="80" data-suffix="+">80+</b><span>Java codebases refactored by my AI pipeline research project</span></li>
+      </ul>
+    </section>
+
+    <!-- WORK: horizontal -->
+    <section class="work" id="work">
+      <div class="work-track" id="work-track">
+        <div class="work-head">
+          <span class="sec-index">02</span>
+          <h2 class="split-lines">Selected<br />work</h2>
+          <p>Four things I've built, shipped or am building now.<span class="wide-only"> Scroll to move sideways.</span></p>
+        </div>
+
+        <article class="panel">
+          <a class="panel-media" href="https://world-cup-trivia-app-msa.vercel.app/" target="_blank" rel="noopener" data-cursor="Open">
+            <img src="/projects/world-cup.jpg" alt="World Cup Quiz Arena login screen" loading="lazy" />
+            <span class="panel-num">01</span>
+          </a>
+          <div class="panel-body">
+            <h3>World Cup Quiz Arena</h3>
+            <p class="panel-desc">Gamified football trivia. XP, levels, daily streaks, achievements and a leaderboard that reorders live over WebSockets the moment anyone finishes a quiz. The server does all the scoring, so client-side cheating gets you nowhere.</p>
+            <p class="panel-stack">React · TypeScript · Zustand · .NET · SignalR · Docker · PostgreSQL</p>
+            <p class="panel-links">
+              <a href="https://world-cup-trivia-app-msa.vercel.app/" target="_blank" rel="noopener">Live site</a>
+              <a href="https://github.com/DhruvE1008/World-Cup-Trivia-App" target="_blank" rel="noopener">Source</a>
+            </p>
+          </div>
+        </article>
+
+        <article class="panel">
+          <a class="panel-media" href="https://msa-project-five.vercel.app" target="_blank" rel="noopener" data-cursor="Open">
+            <img src="/projects/classconnect.jpg" alt="ClassConnect landing page" loading="lazy" />
+            <span class="panel-num">02</span>
+          </a>
+          <div class="panel-body">
+            <h3>ClassConnect</h3>
+            <p class="panel-desc">A networking platform for students: course chats, private messaging and connection suggestions based on shared courses, all updating in real time through SignalR. Storybook-tested components, light and dark themes.</p>
+            <p class="panel-stack">React · TypeScript · .NET 9 · EF Core · PostgreSQL · Tailwind</p>
+            <p class="panel-links">
+              <a href="https://msa-project-five.vercel.app" target="_blank" rel="noopener">Live site</a>
+              <a href="https://github.com/DhruvE1008/ClassConnect" target="_blank" rel="noopener">Source</a>
+            </p>
+          </div>
+        </article>
+
+        <article class="panel">
+          <a class="panel-media" href="https://wphd-prod.fly.dev" target="_blank" rel="noopener" data-cursor="Open">
+            <img src="/projects/wphd.png" alt="WDCC Project Tracker landing page" loading="lazy" />
+            <span class="panel-num">03</span>
+          </a>
+          <div class="panel-body">
+            <h3>WDCC Project Tracker</h3>
+            <p class="panel-desc">A dashboard for the Web Development &amp; Consulting Club, built by a team of ten in sprints. Utilized GitHub, Discord, and OpenAI APIs so the club can see the health and progress of every project at a glance. I also helped develop the frontend for ten pages.</p>
+            <p class="panel-stack">Next.js · Prisma · Supabase · fly.io</p>
+                        <p class="panel-links">
+              <a href="https://wphd-prod.fly.dev" target="_blank" rel="noopener">Live site</a>
+            </p>
+          </div>
+        </article>
+
+        <article class="panel">
+          <a class="panel-media panel-media-type" href="https://github.com/DhruvE1008/Guess-Who-Game" target="_blank" rel="noopener" data-cursor="Source">
+            <img src="/projects/guess-who.png" alt="Guess Who: AI Edition landing page" loading="lazy" />
+            <span class="panel-num">04</span>
+          </a>
+          <div class="panel-body">
+            <h3>Guess Who: AI Edition</h3>
+            <p class="panel-desc">A JavaFX detective game where you interrogate LLM-driven suspects, each with their own personality and voice, then accuse the culprit before the clock runs out. Team project for SOFTENG206 Software Engineering Design 1.</p>
+            <p class="panel-stack">Java · JavaFX · OpenAI API · Maven</p>
+            <p class="panel-links">
+              <a href="https://github.com/DhruvE1008/Guess-Who-Game" target="_blank" rel="noopener">Source</a>
+            </p>
+          </div>
+        </article>
+
+        <div class="work-end">
+          <a href="https://github.com/DhruvE1008" target="_blank" rel="noopener">More on<br />GitHub ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- RESEARCH -->
+    <section class="research" id="research">
+      <div class="research-head">
+        <span class="sec-index">03</span>
+        <h2 class="split-lines">Legacy<br />Upgrade Agentic Pipeline</h2>
+        <p class="research-kicker">Honours research · 2026</p>
+      </div>
+      <div class="research-grid">
+        <div class="research-copy">
+          <p class="big">
+            Give it a codebase from 2014. It hands the work down a chain of specialised
+            agents and comes back with a branch on modern dependencies, tested, or an honest refusal.
+          </p>
+          <p>
+            Built on OpenAI's Codex CLI with each agent defined as a skill. The analyser maps
+            dependency chains through a GitNexus MCP server before anything is touched. Generated
+            smoke and unit tests gate every change, and a validator tests the application with a 
+            PlayWright MCP server, scores the result and rejects the upgrade below a confidence 
+            threshold rather than shipping something half-broken.
+          </p>
+          <p>
+            Evaluated on a 2014-era Express and MongoDB application with 50-plus stale packages
+            across eight package.json files provided by the University of Auckland Library's digital team.
+            The tool was successful in upgrading the application to modern dependencies and continued to meet
+            the digital team's requirements and continued to integrate with other components of the system.
+          </p>
+        </div>
+        <ol class="steps" id="steps">
+          <svg class="steps-line" viewBox="0 0 2 100" preserveAspectRatio="none" aria-hidden="true"><path id="steps-path" d="M1 0 V100" /></svg>
+          <li><b>Orchestrator</b><span>Collects the current and target environments from the user.</span></li>
+          <li><b>Analyser</b><span>Indexes the repository through GitNexus and reports what's stale and what depends on it.</span></li>
+          <li><b>Planner</b><span>Turns the report into a concrete upgrade plan the user signs off.</span></li>
+          <li><b>Test generator</b><span>Writes smoke and unit tests around the files the plan touches.</span></li>
+          <li><b>Executor</b><span>Makes the changes, runs the tests / commands provided by the user, commits to a new branch.</span></li>
+          <li><b>Validator</b><span>Scores the diff against the plan. Below 0.8 confidence, the upgrade is rejected.</span></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="experience" id="experience">
+      <div class="sec-head">
+        <span class="sec-index">04</span>
+        <h2 class="split-lines">Experience</h2>
+      </div>
+
+      <div class="xp-group">
+        <p class="xp-group-label">Work</p>
+        <ul class="xp">
+          <li class="xp-row">
+            <button class="xp-toggle" aria-expanded="true">
+              <span class="xp-when"><span class="xp-dates">Dec 2025 — Feb 2026</span><span class="xp-len">3 months</span></span>
+              <span class="xp-title"><span class="xp-role">Summer Research Intern</span><span class="xp-org">University of Auckland</span></span>
+              <span class="xp-kind">Research</span>
+              <span class="xp-plus" aria-hidden="true"></span>
+            </button>
+            <div class="xp-detail">
+              <div class="xp-detail-inner">
+                <div class="xp-copy">
+                  <p class="xp-lede">Awarded a Summer Research Scholarship to find out whether LLM agents can refactor Java well enough to trust, and to measure it rather than eyeball it.</p>
+                  <ul class="xp-points">
+                    <li>Designed and built a multi-stage agentic pipeline that refactors Java software and evaluates maintainability across 80-plus implementations.</li>
+                    <li>Compared refactoring quality between Alibaba's qwen3-coder and Mistral's Devstral models.</li>
+                    <li>Automated the experiments end to end in Python, driving the Qwen and Vibe CLIs.</li>
+                    <li>Chained prompts so each stage generates the prompt for the next.</li>
+                    <li>Quantified encapsulation, coupling and cohesion changes with CKJM-extended and wrote a cross-model maintainability report.</li>
+                  </ul>
+                </div>
+                <aside class="xp-side">
+                  <div class="xp-figure"><b>80+</b><span>codebases refactored and scored</span></div>
+                  <div class="xp-stack"><span>Used</span>Python · LLM agents · Java · prompt design · CKJM-extended</div>
+                </aside>
+              </div>
+            </div>
+          </li>
+
+          <li class="xp-row">
+            <button class="xp-toggle" aria-expanded="false">
+              <span class="xp-when"><span class="xp-dates">Nov 2024 — Feb 2025</span><span class="xp-len">4 months</span></span>
+              <span class="xp-title"><span class="xp-role">Web Developer / Designer Intern</span><span class="xp-org">The Digital Lab 2023 Ltd.</span></span>
+              <span class="xp-kind">Industry</span>
+              <span class="xp-plus" aria-hidden="true"></span>
+            </button>
+            <div class="xp-detail">
+              <div class="xp-detail-inner">
+                <div class="xp-copy">
+                  <p class="xp-lede">Client work from first brief to live site, for a small studio where I was the person the client talked to.</p>
+                  <ul class="xp-points">
+                    <li>Developed and co-developed five-plus responsive websites in WordPress, HTML and CSS, turning briefs into finished production sites.</li>
+                    <li>Ran the client relationship: gathering requirements, presenting design iterations, handling post-launch maintenance.</li>
+                    <li>Deployed to production, including DNS configuration, MX records and SEO setup.</li>
+                  </ul>
+                </div>
+                <aside class="xp-side">
+                  <div class="xp-figure"><b>5+</b><span>client sites shipped</span></div>
+                  <div class="xp-stack"><span>Used</span>WordPress · HTML/CSS · DNS · SEO</div>
+                </aside>
+              </div>
+            </div>
+          </li>
+
+          <li class="xp-row">
+            <button class="xp-toggle" aria-expanded="false">
+              <span class="xp-when"><span class="xp-dates">2026 — present</span><span class="xp-len">Elected</span></span>
+              <span class="xp-title"><span class="xp-role">Class Representative</span><span class="xp-org">Part IV Software Engineering, University of Auckland</span></span>
+              <span class="xp-kind">Leadership</span>
+              <span class="xp-plus" aria-hidden="true"></span>
+            </button>
+            <div class="xp-detail">
+              <div class="xp-detail-inner">
+                <div class="xp-copy">
+                  <p class="xp-lede">Elected by the final-year software engineering cohort to be their voice to the department.</p>
+                  <ul class="xp-points">
+                    <li>Collect feedback from the cohort and carry it to lecturers and course coordinators.</li>
+                    <li>Help organise and run student events for the year group.</li>
+                  </ul>
+                </div>
+                <aside class="xp-side">
+                  <div class="xp-figure"><b>Part IV</b><span>final-year cohort</span></div>
+                </aside>
+              </div>
+            </div>
+          </li>
+        </ul>
+      </div>
+
+      <div class="xp-group">
+        <p class="xp-group-label">Education</p>
+        <ul class="xp">
+          <li class="xp-row">
+            <button class="xp-toggle" aria-expanded="false">
+              <span class="xp-when"><span class="xp-dates">Feb 2023 — Nov 2026</span><span class="xp-len">4 years</span></span>
+              <span class="xp-title"><span class="xp-role">BE(Hons), Software Engineering</span><span class="xp-org">University of Auckland</span></span>
+              <span class="xp-kind">Degree</span>
+              <span class="xp-plus" aria-hidden="true"></span>
+            </button>
+            <div class="xp-detail">
+              <div class="xp-detail-inner">
+                <div class="xp-copy">
+                  <ul class="xp-points">
+                    <li>Dean's Honours List in 2023, 2024 and 2025, top 5% of the cohort.</li>
+                    <li>First in Course Award, Object-Oriented Programming.</li>
+                    <li>University of Auckland Summer Research Scholarship.</li>
+                    <li>Honours research project: an agentic tool that upgrades legacy codebases end to end.</li>
+                  </ul>
+                </div>
+                <aside class="xp-side">
+                  <div class="xp-figure"><b>8.5</b><span>GPA out of 9</span></div>
+                  <div class="xp-stack"><span>A+ in</span>AI &amp; Machine Learning · Software Architecture · Database Systems · Human-Computer Interaction · Software Quality Assurance · Mobile Autonomous Robotics</div>
+                </aside>
+              </div>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="skills" id="skills">
+      <div class="sec-head">
+        <span class="sec-index">05</span>
+        <h2 class="split-lines">Toolkit</h2>
+      </div>
+      <div class="skills-cloud" id="skills-cloud" aria-hidden="true"></div>
+      <div class="skills-cols">
+        <div><h4>Languages</h4><p>Java, Python, TypeScript, JavaScript, C#, C, SQL</p></div>
+        <div><h4>Frontend</h4><p>React, Next.js, Tailwind, Storybook, Three.js</p></div>
+        <div><h4>Backend &amp; data</h4><p>.NET 9, EF Core, Prisma, PostgreSQL, MongoDB, Supabase, REST, WebSockets, SignalR</p></div>
+        <div><h4>AI &amp; tooling</h4><p>LLM agents, prompt design, MCP, Git, Docker, Linux, Vercel, Render, fly.io, AWS</p></div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact" id="contact">
+      <p class="contact-kicker">Graduated November 2026.</p>
+      <a href="mailto:dhruverinjery@gmail.com" class="contact-email" data-split>Let's talk</a>
+      <p class="contact-sub"><a href="mailto:dhruverinjery@gmail.com">dhruverinjery@gmail.com</a></p>
+      <ul class="contact-links">
+        <li><a href="https://github.com/DhruvE1008" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/dhruv-erinjery-7653bb25b/" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="/resume.pdf" target="_blank" rel="noopener">Resume</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <span>© <span id="year"></span> Dhruv Erinjery</span>
+    <span>Auckland, New Zealand</span>
+    <a href="#top" data-scroll>Back to top ↑</a>
+  </footer>
+
+  <div class="cursor" id="cursor" aria-hidden="true"><span id="cursor-label"></span></div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
